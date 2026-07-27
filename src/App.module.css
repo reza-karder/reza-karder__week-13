@@ -1,0 +1,6 @@
+.title {
+  margin-block-start: 20px;
+  font-weight: 900;
+  text-align: center;
+  color: var(--primary-color);
+}

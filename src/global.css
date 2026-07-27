@@ -1,0 +1,21 @@
+:root {
+  --primary-color: #2169f0;
+  --primary-color-light: #c1c0f7;
+  --bg-color: #efefef;
+}
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+  padding: 0;
+}
+
+html {
+  font-family: "Roboto";
+}
+
+body {
+  overflow-x: hidden;
+  min-height: 100vh;
+  background-color: var(--bg-color);
+}
